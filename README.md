@@ -15,6 +15,6 @@ Special emphasis is placed on examining the relationship between network connect
 
 You can run the simulation directly in your browser without any local setup:
 
-[![Open in Colab](https://colab.research.google.com/drive/1oEWuOe5sztdKXef2ga5plxG9dMgutn1W?usp=sharing)]
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oEWuOe5sztdKXef2ga5plxG9dMgutn1W?usp=sharing)
 
 ---
